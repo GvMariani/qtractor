@@ -1,8 +1,8 @@
 Summary:		An Audio/MIDI multi-track sequencer
 Name:	qtractor
-Version:		1.6.2
+Version:		1.7.0
 Release:		1
-License:		GPLv2+
+License:		GPL-2.0-or-later
 Group:	Sound
 Url:		https://qtractor.sourceforge.net/
 Source0:	https://sourceforge.net/projects/qtractor/files/qtractor/%{version}/%{name}-%{version}.tar.gz
@@ -78,6 +78,7 @@ Audio Workstation GUI, specially dedicated to the personal home-studio.
 
 # Fix FSF address
 sed -i 's/51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA/31 Milk Street, # 960789, Boston, MA 02196, USA/g' src/instruments/Standard1.ins
+
 
 %build
 %cmake \
